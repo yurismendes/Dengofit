@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Dengofit</title>
+<rect width="512" height="512" rx="108" fill="#BF2B54"/>
+<g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 256h152" stroke-width="38"/>
+<path d="M180 184v144m152-144v144" stroke-width="36"/>
+<path d="M140 215v82m232-82v82" stroke-width="30"/>
+</g>
+</svg>

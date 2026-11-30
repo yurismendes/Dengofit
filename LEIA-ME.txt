@@ -1,0 +1,49 @@
+DENGOFIT — VERSÃO CONSOLIDADA
+Etapas 1, 2 e 3 reunidas.
+
+Arquivos:
+Dengofit.html
+manifest.webmanifest
+icon.svg
+sw.js
+
+Uso local:
+Abra Dengofit.html. Os dados ficam neste navegador, na chave dengofit.v1.
+Backups continuam em version: 1.
+Wake Lock, instalação e funcionamento offline dependem do navegador e de HTTPS.
+Vídeos e busca no YouTube precisam de internet.
+
+GitHub Pages:
+1. Coloque os quatro arquivos na mesma pasta do repositório.
+2. Em Settings > Pages, publique a pasta/branch desejada.
+3. Abra https://SEU-USUARIO.github.io/SEU-REPOSITORIO/Dengofit.html.
+4. Abra uma vez com internet para preparar o cache offline.
+5. Após publicar atualizações, feche as abas do aplicativo e abra novamente.
+Ao alterar o app shell, aumente VERSION em sw.js.
+
+Escolha de compatibilidade:
+Prancha usa uma sustentação por série, registrada como 1 repetição.
+A orientação informa até 15–20 segundos e interrupção por perda de postura ou dor.
+Os padrões/chaves antigos do catálogo permanecem válidos.
+
+Verificação:
+Sintaxe e fluxos simulados de inicialização, geração, edição, agenda, importação,
+retomada, persistência e segurança. Recursos físicos precisam de teste no dispositivo.
+
+Testes manuais:
+1. Importe um backup antigo e confira fichas, histórico, perfil e agenda.
+2. Retome uma sessão antiga; salve e saia, aguarde e retome. O intervalo não conta no tempo ativo.
+3. Gere superiores com máquinas, halteres ou elástico; confira bíceps, tríceps e exclusões.
+4. Troque abdominal por prancha e volte; confira referência de uma sustentação por série.
+5. Digite e oculte/feche a página imediatamente; confira preservação do último valor.
+6. Confira bloqueio de geração por revisão profissional e pausa após relato de dor.
+7. Teste editar histórico, duplicar/reordenar fichas, remarcar/pular datas, busca de vídeo e teclado.
+8. Em HTTPS, teste cache offline, atualização, Wake Lock e alertas ligados/desligados.
+
+ÍCONES v1.0.3
+O pacote inclui PNGs normais 192/512, maskable 512 e Apple 180.
+icon.svg permanece como favicon. Publique todos os arquivos na mesma pasta.
+Feche as abas antigas para permitir a ativação do novo service worker.
+Android: teste instalação no Chrome em HTTPS.
+iPhone: Safari > Compartilhar > Adicionar à Tela de Início.
+Chrome DevTools: Application > Manifest > confira a área segura do maskable.
